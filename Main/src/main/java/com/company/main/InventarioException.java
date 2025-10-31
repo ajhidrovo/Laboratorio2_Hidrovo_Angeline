@@ -1,0 +1,8 @@
+
+package com.company.main;
+
+public class InventarioException extends Exception {
+     public InventarioException(String mensaje) {
+        super(mensaje);
+    }
+}
